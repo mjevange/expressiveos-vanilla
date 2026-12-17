@@ -39,6 +39,14 @@ fastboot -w update <fastboot zip>
 After a clean install, your eSIM comes back by itself. Turn Wi-Fi calling on again in Settings
 if you use it.
 
+## Restoring a backup
+
+If you made a backup with the built-in backup app, choose **Restore from backup** in the setup
+wizard and enter your 12-word recovery code. Afterwards:
+
+- **Turn backups on again** in Settings. Restoring leaves them switched off.
+- If you use microG, open **microG Settings > Self-Check** and allow what is unticked again.
+
 ## Root
 
 BakaSU is built into the kernel, and nothing gets root until you allow it in the BakaSU app. Use

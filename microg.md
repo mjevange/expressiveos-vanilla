@@ -87,6 +87,11 @@ top right, "Allow restricted settings".
 
 Signature spoofing needs no action: ExpressiveOS grants it to microG automatically.
 
+## After restoring a backup
+
+A restore brings microG back, but not every permission. Run **Self-Check** again and allow what
+is unticked, for example display over other apps.
+
 ## Getting apps
 
 Install open-source apps with Droid-ify, or apps from the Play Store's catalogue with
