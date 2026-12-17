@@ -92,11 +92,27 @@ Signature spoofing needs no action: ExpressiveOS grants it to microG automatical
 A restore brings microG back, but not every permission. Run **Self-Check** again and allow what
 is unticked, for example display over other apps.
 
-## Getting apps
+## Getting apps from Google Play
 
-Install open-source apps with Droid-ify, or apps from the Play Store's catalogue with
-**Aurora Store**, an open-source Play Store client you can get in Droid-ify. Apps you installed before
+Vanilla has no Play Store, but you can still get the apps that are on it.
+
+**Aurora Store (recommended).** An open source app that downloads apps straight from Google
+Play's own library, without Google's Play Store app. Install it from Droid-ify.
+
+- You can use it without a Google account, with one of Aurora's anonymous accounts.
+- For apps you have paid for, sign in with your own Google account. Google's terms don't cover
+  third-party apps like this, so use your own account at your own risk.
+- It also updates the apps you installed with it.
+
+**Google's own Play Store.** It can be installed on top of microG, in place of microG Companion.
+It is not part of this guide. If you want the Play Store and Google's apps to work out of the box,
+the standard ExpressiveOS edition with Google apps is the better choice.
+
+Aurora Store does not need microG. Many apps from Google Play do, though: without microG they may
+complain that Google Play services are missing, or get no notifications. Apps you installed before
 microG may need to be reinstalled to receive push notifications.
+
+For open source apps, use Droid-ify.
 
 ## Work profiles (optional)
 

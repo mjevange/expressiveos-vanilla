@@ -11,10 +11,24 @@ Wallet.
 
 - **Installing wipes the phone.** Back up first.
 - **Your bootloader must be unlocked.** Unlocking it also wipes the phone.
-- You need **platform-tools** on your computer:
-  <https://developer.android.com/tools/releases/platform-tools>
 
-## 1. Firmware
+## Two ways to install
+
+- **Web installer (easiest, available with the release).** Open
+  <https://expressiveos-flash.daryldenson-apps.workers.dev> in Chrome or Edge on a computer, pick
+  your phone, then choose **Vanilla**. It downloads and installs everything for you, and lets you
+  choose between root and no root.
+- **By hand**, with the steps below.
+
+The web installer does not install firmware. If it says your bootloader is too old, flash the
+bootloader and radio as in step 1 below, then try again.
+
+## By hand
+
+You need **platform-tools** on your computer:
+<https://developer.android.com/tools/releases/platform-tools>
+
+### 1. Firmware
 
 You don't need to flash full stock, only the bootloader and radio from Google's December 2026
 release (`CP4A.261205.008.B2`). Download link: at release.
@@ -28,7 +42,7 @@ fastboot flash radio radio-grizzly-a900a-qpr_261007-261007-m-16537144.img
 fastboot reboot-bootloader
 ```
 
-## 2. Install
+### 2. Install
 
 Download the fastboot zip (link at release). With the phone still in Fastboot Mode:
 
@@ -53,7 +67,7 @@ BakaSU is built into the kernel, and nothing gets root until you allow it in the
 the nightly from a run on the main branch at <https://github.com/Baka-SU/BakaSU/actions>, and
 don't tap "Direct install" in it.
 
-Don't want it? After installing, go back to Fastboot Mode and flash the no-root boot image from
+Don't want it? Choose **Stock** in the web installer. If you install by hand, go back to Fastboot Mode afterwards and flash the no-root boot image from
 the release folder:
 
 ```
