@@ -2,8 +2,11 @@
 
 Guides for **ExpressiveOS Vanilla**: ExpressiveOS without Google apps or Google Play services.
 
-The first release is coming soon, for the Pixel 11 Pro (`grizzly`). Download links will be added
-here when it is out.
+**ExpressiveOS 2.0 Vanilla is out, for the Pixel 11 Pro (`grizzly`).**
+
+- Web installer: <https://expressiveos-flash.daryldenson-apps.workers.dev> (choose Pixel 11 Pro, then Vanilla)
+- Downloads: <https://eos.mje.ninja/grizzly/ExpressiveOS-17.0-20261217-grizzly-2.0-Vanilla-Official/>
+- Firmware (bootloader and radio): <https://eos.mje.ninja/grizzly/firmware/CP4A.261205.008.B2/>
 
 - [Install ExpressiveOS Vanilla](install.md)
 - [Install microG](microg.md) (optional), and what does not work without Google

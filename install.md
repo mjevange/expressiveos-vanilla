@@ -14,7 +14,7 @@ Wallet.
 
 ## Two ways to install
 
-- **Web installer (easiest, available with the release).** Open
+- **Web installer (easiest).** Open
   <https://expressiveos-flash.daryldenson-apps.workers.dev> in Chrome or Edge on a computer, pick
   your phone, then choose **Vanilla**. It downloads and installs everything for you, and lets you
   choose between root and no root.
@@ -31,7 +31,8 @@ You need **platform-tools** on your computer:
 ### 1. Firmware
 
 You don't need to flash full stock, only the bootloader and radio from Google's December 2026
-release (`CP4A.261205.008.B2`). Download link: at release.
+release (`CP4A.261205.008.B2`). Download both files here:
+<https://eos.mje.ninja/grizzly/firmware/CP4A.261205.008.B2/>
 
 Put the phone in Fastboot Mode and run these in the folder you downloaded the files to:
 
@@ -44,10 +45,12 @@ fastboot reboot-bootloader
 
 ### 2. Install
 
-Download the fastboot zip (link at release). With the phone still in Fastboot Mode:
+Download `ExpressiveOS-17.0-20261217-grizzly-2.0-Vanilla-Official-fastboot.zip` from
+<https://eos.mje.ninja/grizzly/ExpressiveOS-17.0-20261217-grizzly-2.0-Vanilla-Official/>.
+With the phone still in Fastboot Mode:
 
 ```
-fastboot -w update <fastboot zip>
+fastboot -w update ExpressiveOS-17.0-20261217-grizzly-2.0-Vanilla-Official-fastboot.zip
 ```
 
 After a clean install, your eSIM comes back by itself. Turn Wi-Fi calling on again in Settings
@@ -68,10 +71,10 @@ the nightly from a run on the main branch at <https://github.com/Baka-SU/BakaSU/
 don't tap "Direct install" in it.
 
 Don't want it? Choose **Stock** in the web installer. If you install by hand, go back to Fastboot Mode afterwards and flash the no-root boot image from
-the release folder:
+the same download folder:
 
 ```
-fastboot flash --slot=all boot <boot-stock.img>
+fastboot flash --slot=all boot ExpressiveOS-17.0-20261217-grizzly-2.0-Vanilla-Official-boot-stock.img
 ```
 
 Updates bring the BakaSU kernel back, so flash it again after each one.
