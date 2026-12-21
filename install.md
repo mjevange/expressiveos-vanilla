@@ -45,12 +45,12 @@ fastboot reboot-bootloader
 
 ### 2. Install
 
-Download `ExpressiveOS-17.0-20261217-grizzly-2.0-Vanilla-Official-fastboot.zip` from
-<https://eos.mje.ninja/grizzly/ExpressiveOS-17.0-20261217-grizzly-2.0-Vanilla-Official/>.
+Download `ExpressiveOS-17.0-20261221-grizzly-2.0.1-Vanilla-Official-fastboot.zip` from
+<https://eos.mje.ninja/grizzly/ExpressiveOS-17.0-20261221-grizzly-2.0.1-Vanilla-Official/>.
 With the phone still in Fastboot Mode:
 
 ```
-fastboot -w update ExpressiveOS-17.0-20261217-grizzly-2.0-Vanilla-Official-fastboot.zip
+fastboot -w update ExpressiveOS-17.0-20261221-grizzly-2.0.1-Vanilla-Official-fastboot.zip
 ```
 
 After a clean install, your eSIM comes back by itself. Turn Wi-Fi calling on again in Settings
@@ -74,7 +74,7 @@ Don't want it? Choose **Stock** in the web installer. If you install by hand, go
 the same download folder:
 
 ```
-fastboot flash --slot=all boot ExpressiveOS-17.0-20261217-grizzly-2.0-Vanilla-Official-boot-stock.img
+fastboot flash --slot=all boot ExpressiveOS-17.0-20261221-grizzly-2.0.1-Vanilla-Official-boot-stock.img
 ```
 
 Updates bring the BakaSU kernel back, so flash it again after each one.
