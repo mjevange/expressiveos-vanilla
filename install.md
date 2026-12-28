@@ -23,10 +23,27 @@ Wallet.
 The web installer does not install firmware. If it says your bootloader is too old, flash the
 bootloader and radio as in step 1 below, then try again.
 
+On **Windows**, both ways need Google's USB driver first: see
+[Windows only: USB driver](#windows-only-usb-driver).
+
 ## By hand
 
 You need **platform-tools** on your computer:
 <https://developer.android.com/tools/releases/platform-tools>
+
+### Windows only: USB driver
+
+macOS and Linux need nothing. On Windows, install Google's USB driver once:
+
+1. Download the **Google USB Driver** from
+   <https://developer.android.com/studio/run/win-usb> and unzip it.
+2. Put the phone in Fastboot Mode and connect it. Open **Device Manager**.
+3. Right-click the phone (often an "Android" device with a yellow triangle) → **Update driver**
+   → **Browse my computer** → **Let me pick** → **Have Disk** → select `android_winusb.inf`
+   from the unzipped folder → **Android Bootloader Interface**.
+4. During the install the phone switches to **fastbootd** (a menu with "Enter recovery").
+   Windows can see it as a new device: if the install stops there, repeat step 3 for it,
+   then run the install again.
 
 ### 1. Firmware
 
