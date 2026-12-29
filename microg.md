@@ -114,8 +114,9 @@ Self-Check line and allow it.
 ## Root manager note
 
 Vanilla builds ship the Wild kernel with BakaSU. microG does not need root. If you use
-the root manager, install the nightly from a main-branch run of `Baka-SU/BakaSU`, and
-do not use its "Direct install" button on these builds.
+the root manager, install it from the BakaSU v1.0.0 release
+(<https://github.com/Baka-SU/BakaSU/releases/tag/v1.0.0>), and do not use its "Direct install"
+button on these builds.
 
 ## Removing microG
 

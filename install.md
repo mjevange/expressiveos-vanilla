@@ -83,11 +83,11 @@ wizard and enter your 12-word recovery code. Afterwards:
 
 ## Root
 
-BakaSU is built into the kernel, and nothing gets root until you allow it in the BakaSU app. Use
-the nightly from a run on the main branch at <https://github.com/Baka-SU/BakaSU/actions>, and
-don't tap "Direct install" in it.
+BakaSU is built into the kernel, and nothing gets root until you allow it in the BakaSU app.
+Install the app from the BakaSU v1.0.0 release:
+<https://github.com/Baka-SU/BakaSU/releases/tag/v1.0.0>. Don't tap "Direct install" in it.
 
-Don't want it? Choose **Stock** in the web installer. If you install by hand, go back to Fastboot Mode afterwards and flash the no-root boot image from
+Don't want it? Choose **no root** in the web installer. If you install by hand, go back to Fastboot Mode afterwards and flash the no-root boot image from
 the same download folder:
 
 ```
