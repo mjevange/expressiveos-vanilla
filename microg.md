@@ -28,31 +28,21 @@ This way microG gets its updates like any other app.
 
 1. In the browser, download and install **Droid-ify**, an F-Droid store client with a nicer
    UI (<https://github.com/Droid-ify/client/releases>).
-2. Turn on microG's own source. Droid-ify already has it: open Repositories in its settings
-   and switch on **microG Project**, at the bottom of the list. Once it is on, it shows as
-   "microG F-Droid repo" with 3 apps.
+2. Turn on microG's own source. Droid-ify already has it: open Repositories in its settings,
+   scroll to the very bottom of the list, and tap the check mark next to
+   **microG F-Droid repo**.
 
-   <img src="images/microg-droidify-repo.png" alt="microG's source switched on in Droid-ify" width="270">
+   <img src="images/microg-droidify-repo.png" alt="Droid-ify's Repositories list, with the check mark next to microG F-Droid repo marked" width="270">
 
-3. In Droid-ify's settings, switch on **Unstable updates**. Droid-ify then refreshes its list
-   and offers the newest microG. Without it you get an older "Suggested" version, which lacks
-   a fix for Android 17.
-4. Search for **microG** and install **microG Services** and **microG Companion**. Both should
-   show version **0.3.18** or later. Leave out Services Framework Proxy, see below.
+3. Search for **microG**, open **microG Services** and **microG Companion**, and tap **Install**
+   at the top of each. Droid-ify installs the latest version. Leave out Services Framework Proxy, see below.
 
-   <img src="images/microg-droidify-search.png" alt="microG Services and microG Companion in Droid-ify, both at 0.3.18" width="270">
-
-**Unstable updates** applies to every app in Droid-ify, so it may also offer test versions of
-other apps. If you would rather leave it off, pick the version yourself: open the app's page,
-don't tap Install at the top, scroll to the bottom to **Versions**, and tap the newest one. You
-then also have to pick later microG updates yourself.
-
-<img src="images/microg-droidify-version.png" alt="The newest version at the top of the Versions list" width="270">
+   <img src="images/microg-droidify-search.png" alt="microG Services and microG Companion in Droid-ify" width="270">
 
 ### By hand
 
 From the official microG releases page, <https://github.com/microg/GmsCore/releases>
-(version 0.3.18 or newer), download two files on the phone:
+(take the latest release), download two files on the phone:
 
 - **microG Services** (`com.google.android.gms-<version>.apk`)
 - **microG Companion** (`com.android.vending-<version>.apk`)
