@@ -1,6 +1,8 @@
 # Install ExpressiveOS Vanilla
 
-For the **Pixel 11 Pro (`grizzly`) only**. Do not use these files on another phone.
+For the **Pixel 11 Pro (`grizzly`)** and the **Pixel 11 Pro XL (`kodiak`)**. Use only the files
+for your model: they don't work on any other phone. In the commands below, `<device>` is
+`grizzly` or `kodiak`.
 
 Vanilla has no Google apps or services. microG is an optional, open source replacement for
 Google Play services. You can install it yourself like any other app, no root needed. The
@@ -48,26 +50,31 @@ macOS and Linux need nothing. On Windows, install Google's USB driver once:
 ### 1. Firmware
 
 You don't need to flash full stock, only the bootloader and radio from Google's December 2026
-release (`CP4A.261205.008.B2`). Download both files here:
-<https://eos.mje.ninja/grizzly/firmware/CP4A.261205.008.B2/>
+release (`CP4A.261205.008.B2`). Download both files for your phone:
+
+- Pixel 11 Pro: <https://eos.mje.ninja/grizzly/firmware/CP4A.261205.008.B2/>
+- Pixel 11 Pro XL: <https://eos.mje.ninja/kodiak/firmware/CP4A.261205.008.B2/>
 
 Put the phone in Fastboot Mode and run these in the folder you downloaded the files to:
 
 ```
-fastboot flash bootloader bootloader-grizzly-spacecraft-17.4-16778810.img
+fastboot flash bootloader bootloader-<device>-spacecraft-17.4-16778810.img
 fastboot reboot-bootloader
-fastboot flash radio radio-grizzly-a900a-qpr_261007-261007-m-16537144.img
+fastboot flash radio radio-<device>-a900a-qpr_261007-261007-m-16537144.img
 fastboot reboot-bootloader
 ```
 
 ### 2. Install
 
-Download `ExpressiveOS-17.0-20261229-grizzly-2.0.3-Vanilla-Official-fastboot.zip` from
-<https://eos.mje.ninja/grizzly/ExpressiveOS-17.0-20261229-grizzly-2.0.3-Vanilla-Official/>.
+Download the `-fastboot.zip` for your phone:
+
+- Pixel 11 Pro: <https://eos.mje.ninja/grizzly/ExpressiveOS-17.0-20261229-grizzly-2.0.3-Vanilla-Official/>
+- Pixel 11 Pro XL: <https://eos.mje.ninja/kodiak/ExpressiveOS-17.0-20261229-kodiak-2.0.3-Vanilla-Official/>
+
 With the phone still in Fastboot Mode:
 
 ```
-fastboot -w update ExpressiveOS-17.0-20261229-grizzly-2.0.3-Vanilla-Official-fastboot.zip
+fastboot -w update ExpressiveOS-17.0-20261229-<device>-2.0.3-Vanilla-Official-fastboot.zip
 ```
 
 After a clean install, your eSIM comes back by itself. Turn Wi-Fi calling on again in Settings
@@ -91,7 +98,7 @@ Don't want it? Choose **no root** in the web installer. If you install by hand, 
 the same download folder:
 
 ```
-fastboot flash --slot=all boot ExpressiveOS-17.0-20261229-grizzly-2.0.3-Vanilla-Official-boot-stock.img
+fastboot flash --slot=all boot ExpressiveOS-17.0-20261229-<device>-2.0.3-Vanilla-Official-boot-stock.img
 ```
 
 Updates bring the BakaSU kernel back, so flash it again after each one.
