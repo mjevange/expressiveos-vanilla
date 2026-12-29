@@ -14,17 +14,17 @@ Wallet.
 
 ## Two ways to install
 
-- **Web installer (easiest).** Open
-  <https://expressiveos-flash.daryldenson-apps.workers.dev> in Chrome or Edge on a computer, pick
-  your phone, then choose **Vanilla**. It downloads and installs everything for you, and lets you
-  choose between root and no root.
-- **By hand**, with the steps below.
-
-The web installer does not install firmware. If it says your bootloader is too old, flash the
-bootloader and radio as in step 1 below, then try again.
-
 On **Windows**, both ways need Google's USB driver first: see
 [Windows only: USB driver](#windows-only-usb-driver).
+
+- **Web installer (easiest):** Chrome or Edge required. Visit
+  [EOS Flash](https://expressiveos-flash.daryldenson-apps.workers.dev), choose your model, then
+  **Vanilla**, then **root** or **no root**.
+  - If it says your bootloader is too old, flash the firmware as in [1. Firmware](#1-firmware)
+    below, then try again.
+  - It runs on a computer, or on another Android phone with Chrome: connect the two with a USB
+    cable.
+- **By hand**, with the steps below.
 
 ## By hand
 
