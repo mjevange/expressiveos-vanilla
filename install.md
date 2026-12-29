@@ -36,7 +36,7 @@ You need **platform-tools** on your computer:
 macOS and Linux need nothing. On Windows, install Google's USB driver once:
 
 1. Download the **Google USB Driver** from
-   <https://developer.android.com/studio/run/win-usb> and unzip it.
+   <https://dl.google.com/android/repository/usb_driver_r13-windows.zip> and unzip it.
 2. Put the phone in Fastboot Mode and connect it. Open **Device Manager**.
 3. Right-click the phone (often an "Android" device with a yellow triangle) → **Update driver**
    → **Browse my computer** → **Let me pick** → **Have Disk** → select `android_winusb.inf`
