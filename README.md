@@ -9,7 +9,7 @@ Web installer: <https://expressiveos-flash.daryldenson-apps.workers.dev> (choose
 | Phone | Downloads | Firmware (bootloader and radio) | Release notes |
 |---|---|---|---|
 | Pixel 11 Pro (`grizzly`) | [2.0.3 Vanilla](https://eos.mje.ninja/grizzly/ExpressiveOS-17.0-20261229-grizzly-2.0.3-Vanilla-Official/) | [CP4A.261205.008.B2](https://eos.mje.ninja/grizzly/firmware/CP4A.261205.008.B2/) | [2.0.3](release-notes/2.0.3-vanilla.md) |
-| Pixel 11 Pro XL (`kodiak`) | [2.0.3 Vanilla](https://eos.mje.ninja/kodiak/ExpressiveOS-17.0-20261229-kodiak-2.0.3-Vanilla-Official/) | [CP4A.261205.008.B2](https://eos.mje.ninja/kodiak/firmware/CP4A.261205.008.B2/) | [2.0.3](release-notes/2.0.3-vanilla-kodiak.md) |
+| Pixel 11 Pro XL (`kodiak`) | [2.0.3 Vanilla](https://eos.mje.ninja/kodiak/ExpressiveOS-17.0-20261229-kodiak-2.0.3-Vanilla-Official/) | [CP4A.261205.008.B2](https://eos.mje.ninja/kodiak/firmware/CP4A.261205.008.B2/) | [2.0.3](release-notes/2.0.3-vanilla.md) |
 
 - [Install ExpressiveOS Vanilla](install.md)
 - [Install microG](microg.md) (optional), and what does not work without Google
