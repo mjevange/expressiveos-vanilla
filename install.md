@@ -21,8 +21,7 @@ On **Windows**, both ways need Google's USB driver first: see
 
 - **Web installer (easiest):** Chrome or Edge required. Visit
   [EOS Flash](https://expressiveos-flash.daryldenson-apps.workers.dev), choose your model, then
-  **Vanilla**, then **root** or **no root**. The Pixel 8 isn't in the web installer yet: install
-  it by hand.
+  **Vanilla**, then **root** or **no root**.
   - If it says your bootloader is too old, flash the firmware as in [1. Firmware](#1-firmware)
     below, then try again.
   - It runs on a computer, or on another Android phone with Chrome: connect the two with a USB

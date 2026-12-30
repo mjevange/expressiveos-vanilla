@@ -4,7 +4,7 @@ Guides for **ExpressiveOS Vanilla**: ExpressiveOS without Google apps or Google 
 
 **ExpressiveOS 2.0.3 Vanilla is out, for the Pixel 11 Pro (`grizzly`), Pixel 11 Pro XL (`kodiak`) and Pixel 8 (`shiba`).**
 
-Web installer: <https://expressiveos-flash.daryldenson-apps.workers.dev> (choose your model, then Vanilla; the Pixel 8 installs by hand for now)
+Web installer: <https://expressiveos-flash.daryldenson-apps.workers.dev> (choose your model, then Vanilla)
 
 | Phone | Downloads | Firmware (bootloader and radio) | Release notes |
 |---|---|---|---|
